@@ -25,7 +25,7 @@ $multi = Tenant::isMulti();
 require __DIR__ . '/views/auth_layout.php';
 auth_start('Log in');
 ?>
-      <h1>Good to see you po</h1>
+      <h1>Good to see you</h1>
       <p class="lede"><?= $multi ? 'Log in with your username. The system opens your own company.' : 'Log in to ' . h(Settings::get('company_name')) . '.' ?></p>
       <?php foreach (take_flash() as [$type, $msg]): ?>
         <div class="alert alert-<?= h($type) ?> py-2"><?= h($msg) ?></div>
